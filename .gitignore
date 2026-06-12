@@ -35,6 +35,9 @@ desktop.ini
 *.swp
 *.swo
 
+# Claude Code local settings (machine-specific)
+.claude/settings.local.json
+
 # Misc
 *.tmp
 .cache/

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { AgentationDev } from "./_components/AgentationDev";
 
 export const metadata: Metadata = {
   title: "핏메이트 — 잘 가고 있는지 한눈에",
@@ -16,6 +17,7 @@ export default function RootLayout({
     <html lang="ko" className="h-full">
       <body className="min-h-full flex flex-col bg-canvas text-foreground">
         {children}
+        <AgentationDev />
       </body>
     </html>
   );

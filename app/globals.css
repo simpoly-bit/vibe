@@ -1,26 +1,53 @@
+/* Pretendard — full Korean coverage, OFL. Dynamic subset CDN. Must precede other rules. */
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+  FitMate design tokens (docs/DESIGN.md).
+  Near-black canvas; FitMate Green is the on-track "go" signal only.
+  Spacing intentionally NOT redefined as t-shirt keys — Tailwind v4 would
+  let width utils (max-w-md 등) read the same names. Use numeric spacing utils.
+*/
+@theme {
+  --color-canvas: #121212;
+  --color-surface: #181818;
+  --color-surface-mid: #1f1f1f;
+  --color-surface-card: #252525;
+  --color-surface-tag: #3a3a3a;
+
+  --color-brand: #1ed760;
+  --color-brand-border: #1db954;
+  --color-on-brand: #000000;
+
+  --color-foreground: #ffffff;
+  --color-muted: #b3b3b3;
+  --color-faint: #7c7c7c;
+  --color-hairline: #4d4d4d;
+
+  --color-error: #f3727f;
+  --color-warning: #ffa42b;
+  --color-info: #539df5;
+
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, "Apple SD Gothic Neo",
+    "Noto Sans KR", sans-serif;
+
+  --shadow-heavy: rgba(0, 0, 0, 0.5) 0px 8px 24px;
+  --shadow-medium: rgba(0, 0, 0, 0.3) 0px 8px 8px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-canvas);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Action labels: wide tracking, sentence-case Korean (no uppercase). */
+.label-track {
+  letter-spacing: 0.09em;
 }

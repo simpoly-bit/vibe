@@ -21,12 +21,12 @@ export default function LandingPage() {
       <main className="flex flex-1 flex-col justify-center px-6 py-12 sm:px-10">
         <div className="mx-auto flex w-full max-w-[60rem] flex-col gap-10">
           <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-            <h1 className="text-balance text-[28px] font-bold leading-tight tracking-tight sm:text-[40px]">
+            <h1 className="text-balance text-[28px] font-normal leading-tight tracking-tight sm:text-[40px]">
               기록하는 앱 말고,
               <br />
-              내가 잘 가고 있는지 한눈에 보여주는
+              잘 가고 있는지 한눈에 확인하는
               <br />
-              다이어트 대시보드.
+              <span className="font-bold">다이어트 대시보드</span>
             </h1>
 
             <div className="flex flex-col items-center gap-3 sm:items-start">
